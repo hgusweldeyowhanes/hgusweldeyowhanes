@@ -6,7 +6,7 @@
 
 Backend, APIs, and applied ML — shipping products with **Python / Django**, **C# / .NET**, and clean engineering.
 
-[![Profile views](https://komarev.com/ghpvc/?username=hgusweldeyowhanes&color=0e75b6)](https://github.com/hgusweldeyowhanes)
+[![Profile views](https://visitor-badge.laobi.icu/badge?page_id=hgusweldeyowhanes.hgusweldeyowhanes)](https://github.com/hgusweldeyowhanes)
 [![Followers](https://img.shields.io/github/followers/hgusweldeyowhanes?style=social)](https://github.com/hgusweldeyowhanes?tab=followers)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hgus_Weldeyowhanes-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hgus-weldeyowhanes/)
 [![Email](https://img.shields.io/badge/Email-hgusha2010%40gmail.com-c14438?style=flat&logo=gmail&logoColor=white)](mailto:hgusha2010@gmail.com)
