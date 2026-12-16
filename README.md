@@ -50,7 +50,7 @@ All repos → [github.com/hgusweldeyowhanes?tab=repositories](https://github.com
 
 **Frontend** · `React` · `HTML/CSS`
 
-**Data & ML** · `pandas` · `NumPy` · `scikit-learn` · `Matplotlib` · `Seaborn` · `Jupyter` · feature engineering & model evaluation
+**Data & ML** · `pandas` · `NumPy` · `scikit-learn` · `XGBoost` · `Keras` · `OpenCV` · `Matplotlib` · `Seaborn` · `Jupyter` · feature engineering, EDA & model evaluation
 
 **Databases & Tools** · `PostgreSQL` · `Redis` · `Docker` · `Git` · `Render`
 
