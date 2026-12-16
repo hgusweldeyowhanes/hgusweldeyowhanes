@@ -29,9 +29,9 @@ I build **production backends** and **useful ML&AI systems**—APIs, real-time s
 
 | Project | What it does | Stack |
 |---------|----------------|--------|
-| [**telegram-bot**](https://github.com/hgusweldeyowhanes/telegram-bot) | Daily tech briefings — topics, dedupe, optional AI summaries (deployed on Render) | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) Telegram · NewsAPI |
+| [**crop-advisory**](https://github.com/hgusweldeyowhanes/crop-advisory) | Offline coffee-leaf scanner: on-device model, photo gates, English/Amharic advice | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) NumPy · FastAPI · PWA |
 | [**Sign-Language-Detection**](https://github.com/hgusweldeyowhanes/Sign-Language-Detection) | Real-time signs + A–Z fingerspelling studio (TTS, practice, export) | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) OpenCV · MediaPipe · Keras |
-| [**ecommerce-platform-backend**](https://github.com/hgusweldeyowhanes/ecommerce-platform-backend) | Modular shop API: catalog, cart, auth, checkout, payments | ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white) DRF · JWT · Celery |
+| [**algorithms-and-complexity**](https://github.com/hgusweldeyowhanes/algorithms-and-complexity) | SAT, TSP, automata, NP reductions, and complexity experiments | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) algorithms · complexity |
 | [**realtime-chat-service**](https://github.com/hgusweldeyowhanes/realtime-chat-service) | Real-time 1:1 / group chat with presence | ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white) Channels · WebSockets · Docker |
 | [**diabetes-risk-prediction**](https://github.com/hgusweldeyowhanes/diabetes-risk-prediction) | Clinical risk scoring with ensemble ML + explanations | ![Python](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) Django · React |
 | [**website-Phishing-detector**](https://github.com/hgusweldeyowhanes/website-Phishing-detector) | Classify suspicious URLs | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) scikit-learn |
