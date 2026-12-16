@@ -44,13 +44,17 @@ All repos → [github.com/hgusweldeyowhanes?tab=repositories](https://github.com
 
 ### Skills
 
-**Languages** · `Python` · `C#` · `SQL` · `JavaScript` · `HTML/CSS` · `C++` · `C`
+**Languages** · `Python` · `C#` · `SQL` · `JavaScript` · `C++` · `C`
 
-**Backend** · `Django` · `DRF` · `.NET` · `ASP.NET` · `JWT` · `WebSockets` · `Docker` · `PostgreSQL` · `Redis` · `Celery`
+**Backend** · `Django` · `DRF` · `ASP.NET Core` · `JWT` · `WebSockets` · `Celery`
 
-**Data & ML** · `pandas` · `NumPy` · `scikit-learn` · `Matplotlib` / `Seaborn` · `Jupyter` · evaluation & feature engineering
+**Frontend** · `React` · `HTML/CSS`
 
-**Practices** · REST design · service layers · testing · Git · clear docs · deploy (Render / Docker)
+**Data & ML** · `pandas` · `NumPy` · `scikit-learn` · `Matplotlib` · `Seaborn` · `Jupyter` · feature engineering & model evaluation
+
+**Databases & Tools** · `PostgreSQL` · `Redis` · `Docker` · `Git` · `Render`
+
+**Practices** · REST API design · service layers · testing
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
